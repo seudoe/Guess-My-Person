@@ -1,0 +1,48 @@
+.turn-timer {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 4px 8px 3px;
+  background: #f1f8e9;
+}
+
+.turn-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 3px;
+}
+
+.turn-label {
+  font-weight: 500;
+}
+
+.turn-label.your-turn {
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.turn-label.window-open {
+  color: #6a1b9a;
+  font-weight: 700;
+}
+
+.time-left {
+  font-weight: 700;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.5s;
+}
+
+.timer-track {
+  height: 5px;
+  background: #ddd;
+  overflow: hidden;
+}
+
+.timer-fill {
+  height: 100%;
+  transition: width 1s linear, background 0.5s;
+}

@@ -1,0 +1,666 @@
+[
+  {
+    "name": "Tom Cruise",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1962,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tom_cruise_1989.jpg"
+  },
+  {
+    "name": "Leonardo DiCaprio",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1974,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Leonardo_DiCaprio_2014.jpg"
+  },
+  {
+    "name": "Brad Pitt",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1963,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/BradPittBAR08.jpg"
+  },
+  {
+    "name": "Johnny Depp",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1963,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Johnny_Depp_%28July_2009%29_2.jpg"
+  },
+  {
+    "name": "Robert Downey Jr.",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1965,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Robert_Downey_Jr._2014_Comic-Con.jpg"
+  },
+  {
+    "name": "Dwayne Johnson",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1972,
+    "knownFor": "Actor, Wrestler",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg"
+  },
+  {
+    "name": "Keanu Reeves",
+    "country": "Canada",
+    "gender": "Male",
+    "born": 1964,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Reuni%C3%A3o_com_o_ator_norte-americano_Keanu_Reeves_%2846806576944%29_%28cropped%29.jpg"
+  },
+  {
+    "name": "Will Smith",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1968,
+    "knownFor": "Actor, Rapper",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg"
+  },
+  {
+    "name": "Morgan Freeman",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1937,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Morgan_Freeman_Cannes.jpg"
+  },
+  {
+    "name": "Samuel L. Jackson",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1948,
+    "knownFor": "Actor",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Samuel_L._Jackson_2017.jpg"
+  },
+  {
+    "name": "Scarlett Johansson",
+    "country": "USA",
+    "gender": "Female",
+    "born": 1984,
+    "knownFor": "Actress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Scarlett_Johansson-8588.jpg"
+  },
+  {
+    "name": "Emma Watson",
+    "country": "United Kingdom",
+    "gender": "Female",
+    "born": 1990,
+    "knownFor": "Actress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Emma_Watson_2012_Shankbone.JPG"
+  },
+  {
+    "name": "Jennifer Lawrence",
+    "country": "USA",
+    "gender": "Female",
+    "born": 1990,
+    "knownFor": "Actress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jennifer_Lawrence_in_2018.png"
+  },
+  {
+    "name": "Angelina Jolie",
+    "country": "USA",
+    "gender": "Female",
+    "born": 1975,
+    "knownFor": "Actress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Angelina_Jolie_by_Gage_Skidmore_3.jpg"
+  },
+  {
+    "name": "Margot Robbie",
+    "country": "Australia",
+    "gender": "Female",
+    "born": 1990,
+    "knownFor": "Actress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Margot_Robbie_at_Somerset_House_in_2013_%28cropped%29.jpg"
+  },
+  {
+    "name": "Taylor Swift",
+    "country": "USA",
+    "gender": "Female",
+    "born": 1989,
+    "knownFor": "Singer",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Taylor_Swift_Red_Tour_2%2C_2013.jpg"
+  },
+  {
+    "name": "Ed Sheeran",
+    "country": "United Kingdom",
+    "gender": "Male",
+    "born": 1991,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Justin Bieber",
+    "country": "Canada",
+    "gender": "Male",
+    "born": 1994,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Beyoncé",
+    "country": "USA",
+    "gender": "Female",
+    "born": 1981,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Rihanna",
+    "country": "Barbados",
+    "gender": "Female",
+    "born": 1988,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Adele",
+    "country": "United Kingdom",
+    "gender": "Female",
+    "born": 1988,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Drake",
+    "country": "Canada",
+    "gender": "Male",
+    "born": 1986,
+    "knownFor": "Rapper",
+    "image": null
+  },
+  {
+    "name": "Bruno Mars",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1985,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "The Weeknd",
+    "country": "Canada",
+    "gender": "Male",
+    "born": 1990,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Billie Eilish",
+    "country": "USA",
+    "gender": "Female",
+    "born": 2001,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Michael Jackson",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1958,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Elvis Presley",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1935,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Freddie Mercury",
+    "country": "United Kingdom",
+    "gender": "Male",
+    "born": 1946,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Eminem",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1972,
+    "knownFor": "Rapper",
+    "image": null
+  },
+  {
+    "name": "Shakira",
+    "country": "Colombia",
+    "gender": "Female",
+    "born": 1977,
+    "knownFor": "Singer",
+    "image": null
+  },
+  {
+    "name": "Lionel Messi",
+    "country": "Argentina",
+    "gender": "Male",
+    "born": 1987,
+    "knownFor": "Footballer",
+    "image": null
+  },
+  {
+    "name": "Cristiano Ronaldo",
+    "country": "Portugal",
+    "gender": "Male",
+    "born": 1985,
+    "knownFor": "Footballer",
+    "image": null
+  },
+  {
+    "name": "Neymar",
+    "country": "Brazil",
+    "gender": "Male",
+    "born": 1992,
+    "knownFor": "Footballer",
+    "image": null
+  },
+  {
+    "name": "Kylian Mbappé",
+    "country": "France",
+    "gender": "Male",
+    "born": 1998,
+    "knownFor": "Footballer",
+    "image": null
+  },
+  {
+    "name": "Virat Kohli",
+    "country": "India",
+    "gender": "Male",
+    "born": 1988,
+    "knownFor": "Cricketer",
+    "image": null
+  },
+  {
+    "name": "Sachin Tendulkar",
+    "country": "India",
+    "gender": "Male",
+    "born": 1973,
+    "knownFor": "Cricketer",
+    "image": null
+  },
+  {
+    "name": "MS Dhoni",
+    "country": "India",
+    "gender": "Male",
+    "born": 1981,
+    "knownFor": "Cricketer",
+    "image": null
+  },
+  {
+    "name": "Michael Jordan",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1963,
+    "knownFor": "Basketball Player",
+    "image": null
+  },
+  {
+    "name": "LeBron James",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1984,
+    "knownFor": "Basketball Player",
+    "image": null
+  },
+  {
+    "name": "Roger Federer",
+    "country": "Switzerland",
+    "gender": "Male",
+    "born": 1981,
+    "knownFor": "Tennis Player",
+    "image": null
+  },
+  {
+    "name": "Rafael Nadal",
+    "country": "Spain",
+    "gender": "Male",
+    "born": 1986,
+    "knownFor": "Tennis Player",
+    "image": null
+  },
+  {
+    "name": "Novak Djokovic",
+    "country": "Serbia",
+    "gender": "Male",
+    "born": 1987,
+    "knownFor": "Tennis Player",
+    "image": null
+  },
+  {
+    "name": "Usain Bolt",
+    "country": "Jamaica",
+    "gender": "Male",
+    "born": 1986,
+    "knownFor": "Sprinter",
+    "image": null
+  },
+  {
+    "name": "Mike Tyson",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1966,
+    "knownFor": "Boxer",
+    "image": null
+  },
+  {
+    "name": "Elon Musk",
+    "country": "South Africa",
+    "gender": "Male",
+    "born": 1971,
+    "knownFor": "Entrepreneur",
+    "image": null
+  },
+  {
+    "name": "Bill Gates",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1955,
+    "knownFor": "Microsoft Founder",
+    "image": null
+  },
+  {
+    "name": "Steve Jobs",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1955,
+    "knownFor": "Apple Co-Founder",
+    "image": null
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1984,
+    "knownFor": "Meta Founder",
+    "image": null
+  },
+  {
+    "name": "Jeff Bezos",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1964,
+    "knownFor": "Amazon Founder",
+    "image": null
+  },
+  {
+    "name": "Sam Altman",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1985,
+    "knownFor": "OpenAI CEO",
+    "image": null
+  },
+  {
+    "name": "Jensen Huang",
+    "country": "Taiwan",
+    "gender": "Male",
+    "born": 1963,
+    "knownFor": "NVIDIA CEO",
+    "image": null
+  },
+  {
+    "name": "Warren Buffett",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1930,
+    "knownFor": "Investor",
+    "image": null
+  },
+  {
+    "name": "Albert Einstein",
+    "country": "Germany",
+    "gender": "Male",
+    "born": 1879,
+    "knownFor": "Physicist",
+    "image": null
+  },
+  {
+    "name": "Isaac Newton",
+    "country": "England",
+    "gender": "Male",
+    "born": 1643,
+    "knownFor": "Physicist",
+    "image": null
+  },
+  {
+    "name": "Nikola Tesla",
+    "country": "Serbia",
+    "gender": "Male",
+    "born": 1856,
+    "knownFor": "Inventor",
+    "image": null
+  },
+  {
+    "name": "Galileo Galilei",
+    "country": "Italy",
+    "gender": "Male",
+    "born": 1564,
+    "knownFor": "Astronomer",
+    "image": null
+  },
+  {
+    "name": "Charles Darwin",
+    "country": "England",
+    "gender": "Male",
+    "born": 1809,
+    "knownFor": "Naturalist",
+    "image": null
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "country": "India",
+    "gender": "Male",
+    "born": 1869,
+    "knownFor": "Independence Leader",
+    "image": null
+  },
+  {
+    "name": "Nelson Mandela",
+    "country": "South Africa",
+    "gender": "Male",
+    "born": 1918,
+    "knownFor": "Political Leader",
+    "image": null
+  },
+  {
+    "name": "Abraham Lincoln",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1809,
+    "knownFor": "US President",
+    "image": null
+  },
+  {
+    "name": "Martin Luther King Jr.",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1929,
+    "knownFor": "Civil Rights Leader",
+    "image": null
+  },
+  {
+    "name": "Narendra Modi",
+    "country": "India",
+    "gender": "Male",
+    "born": 1950,
+    "knownFor": "Prime Minister",
+    "image": null
+  },
+  {
+    "name": "Donald Trump",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1946,
+    "knownFor": "US President",
+    "image": null
+  },
+  {
+    "name": "Barack Obama",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1961,
+    "knownFor": "US President",
+    "image": null
+  },
+  {
+    "name": "Vladimir Putin",
+    "country": "Russia",
+    "gender": "Male",
+    "born": 1952,
+    "knownFor": "Russian President",
+    "image": null
+  },
+  {
+    "name": "Volodymyr Zelenskyy",
+    "country": "Ukraine",
+    "gender": "Male",
+    "born": 1978,
+    "knownFor": "President",
+    "image": null
+  },
+  {
+    "name": "Xi Jinping",
+    "country": "China",
+    "gender": "Male",
+    "born": 1953,
+    "knownFor": "President",
+    "image": null
+  },
+  {
+    "name": "A. P. J. Abdul Kalam",
+    "country": "India",
+    "gender": "Male",
+    "born": 1931,
+    "knownFor": "Scientist, President",
+    "image": null
+  },
+  {
+    "name": "MrBeast",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1998,
+    "knownFor": "YouTuber",
+    "image": null
+  },
+  {
+    "name": "PewDiePie",
+    "country": "Sweden",
+    "gender": "Male",
+    "born": 1989,
+    "knownFor": "YouTuber",
+    "image": null
+  },
+  {
+    "name": "Markiplier",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1989,
+    "knownFor": "YouTuber",
+    "image": null
+  },
+  {
+    "name": "KSI",
+    "country": "United Kingdom",
+    "gender": "Male",
+    "born": 1993,
+    "knownFor": "YouTuber",
+    "image": null
+  },
+  {
+    "name": "Logan Paul",
+    "country": "USA",
+    "gender": "Male",
+    "born": 1995,
+    "knownFor": "YouTuber",
+    "image": null
+  },
+  {
+    "name": "Shah Rukh Khan",
+    "country": "India",
+    "gender": "Male",
+    "born": 1965,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Salman Khan",
+    "country": "India",
+    "gender": "Male",
+    "born": 1965,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Aamir Khan",
+    "country": "India",
+    "gender": "Male",
+    "born": 1965,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Amitabh Bachchan",
+    "country": "India",
+    "gender": "Male",
+    "born": 1942,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Deepika Padukone",
+    "country": "India",
+    "gender": "Female",
+    "born": 1986,
+    "knownFor": "Actress",
+    "image": null
+  },
+  {
+    "name": "Priyanka Chopra",
+    "country": "India",
+    "gender": "Female",
+    "born": 1982,
+    "knownFor": "Actress",
+    "image": null
+  },
+  {
+    "name": "Rajinikanth",
+    "country": "India",
+    "gender": "Male",
+    "born": 1950,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Allu Arjun",
+    "country": "India",
+    "gender": "Male",
+    "born": 1982,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Ranbir Kapoor",
+    "country": "India",
+    "gender": "Male",
+    "born": 1982,
+    "knownFor": "Actor",
+    "image": null
+  },
+  {
+    "name": "Akshay Kumar",
+    "country": "India",
+    "gender": "Male",
+    "born": 1967,
+    "knownFor": "Actor",
+    "image": null
+  }
+]

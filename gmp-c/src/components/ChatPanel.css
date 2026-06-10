@@ -1,0 +1,172 @@
+/* ════════════════════════════════════════════════
+   Chat Panel — fills its grid cell fully
+   ════════════════════════════════════════════════ */
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  height: 100%;         /* fill grid cell height */
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ── Header ─────────────────────────────────────── */
+.chat-header {
+  padding: 5px 8px;
+  border-bottom: 1px solid #c8e6c9;
+  background: #e8f5e9;
+  font-weight: 700;
+  font-size: 12px;
+  color: #1b5e20;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chat-asker-notice {
+  font-size: 9px;
+  font-weight: 500;
+  color: #777;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 1px 5px;
+  text-transform: none;
+  letter-spacing: 0;
+
+  &.asker {
+    color: #e65100;
+    background: #fff8e1;
+    border-color: #ffca28;
+  }
+}
+
+/* ── Scrollable message list ────────────────────── */
+.chat-messages {
+  flex: 1;            /* take all remaining height */
+  overflow-y: auto;   /* ← scrollable */
+  min-height: 0;      /* ← required */
+  padding: 5px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+}
+
+/* ── Regular message ────────────────────────────── */
+.chat-msg {
+  padding: 1px 4px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.chat-msg.mine .chat-sender { color: #2e7d32; font-weight: 700; }
+.chat-msg.mine .chat-text   { color: #1b5e20; }
+
+.chat-sender { font-weight: 600; color: #333; }
+.chat-text   { color: #555; }
+
+.hidden-msg { opacity: 0.75; }
+.hidden-badge { font-size: 9px; margin-left: 3px; opacity: 0.5; }
+
+/* ── System messages ────────────────────────────── */
+.chat-msg.system {
+  padding: 3px 6px;
+  margin: 1px 0;
+}
+
+.sys-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.sys-line { display: block; }
+
+/* ── Event colours ──────────────────────────────── */
+
+/* join — light green */
+.chat-msg.system.sys-join {
+  background: #e8f5e9;
+  .sys-text { color: #2e7d32; }
+}
+
+/* left — light red */
+.chat-msg.system.sys-left {
+  background: #ffebee;
+  .sys-text { color: #c62828; }
+}
+
+/* guessed — solid dark green, white text */
+.chat-msg.system.sys-guessed {
+  background: #1b5e20;
+  .sys-text { color: #fff; font-weight: 700; }
+}
+
+/* question-result — solid indigo, white text, multi-line */
+.chat-msg.system.sys-question-result {
+  background: #283593;
+  padding: 5px 8px;
+  .sys-text {
+    color: #c5cae9;
+    gap: 2px;
+    .sys-line:first-child {
+      font-weight: 700;
+      font-size: 12px;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+  }
+}
+
+/* info — grey, italic */
+.chat-msg.system.sys-info {
+  background: #f5f5f5;
+  .sys-text { color: #777; font-style: italic; }
+}
+
+/* ── Input bar ──────────────────────────────────── */
+.chat-input-row {
+  display: flex;
+  gap: 4px;
+  padding: 5px 7px;
+  border-top: 1px solid #c8e6c9;
+  background: #f9fffe;
+  flex-shrink: 0;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 5px 8px;
+  border: 1px solid #c8e6c9;
+  font-size: 12px;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.1s;
+
+  &:focus { border-color: #66bb6a; }
+}
+
+.chat-send-btn {
+  padding: 0 10px;
+  border: 1px solid #66bb6a;
+  font-size: 13px;
+  cursor: pointer;
+  background: #43a047;
+  color: #fff;
+  font-weight: 700;
+  transition: background 0.1s;
+
+  &:hover:not(:disabled) { background: #2e7d32; }
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    background: #ccc;
+    border-color: #bbb;
+    color: #888;
+  }
+}

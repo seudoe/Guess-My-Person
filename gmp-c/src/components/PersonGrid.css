@@ -1,0 +1,158 @@
+/* ════════════════════════════════════════════════════════════════
+   Person Grid
+   --pg-cols is set inline (1–4) by the component.
+
+   Layout rules
+   ────────────
+   • Cards always fill the full width equally — each card is
+     exactly (100% / cols) wide, achieved via CSS grid.
+   • ≤ 4 players  → 1 row
+   • 5–8 players  → 2 rows of 4; a partial last row is centered
+     via justify-content: center on the grid.
+   ════════════════════════════════════════════════════════════════ */
+
+.person-grid {
+  display: grid;
+  /* repeat(--pg-cols, 1fr) fills the full width equally */
+  grid-template-columns: repeat(var(--pg-cols, 4), 1fr);
+  justify-content: center;    /* centers a partial last row */
+  background: #fff;
+  border-bottom: none;        /* App.css / gmp-persons handles the divider */
+  /* No gap — borders are shared between cells */
+}
+
+/* ── Card ────────────────────────────────────────────────────── */
+.person-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 4px 6px;
+
+  /* right + bottom border; left suppressed by default */
+  border-right: 1px solid #c8e6c9;
+  border-bottom: 1px solid #c8e6c9;
+  border-left: none;
+  border-top: none;
+
+  background: #f9fffe;
+  min-width: 0;               /* allow shrinking inside grid cell */
+}
+
+/* First card in each row gets its left border */
+.person-card.row-start {
+  border-left: 1px solid #c8e6c9;
+}
+
+/* Top border on the very first card only (top-left corner) */
+.person-card:first-child {
+  border-top: 1px solid #c8e6c9;
+}
+
+/* Extend top border across the whole first row */
+.person-card:nth-child(-n + 4) {
+  border-top: 1px solid #c8e6c9;
+}
+
+.person-card.you {
+  background: #e8f5e9;
+}
+
+.person-card.active-turn {
+  background: #fff9c4;
+  border-color: #f9a825;
+}
+
+/* ── Image wrap — square, fills the card width ──────────────── */
+.person-image-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 120px;           /* cap so it doesn't get absurd on very wide screens */
+  overflow: hidden;
+  background: #dceefb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #b3d9f7;
+}
+
+.person-card.you .person-image-wrap {
+  background: #c8e6c9;
+  border-color: #81c784;
+}
+
+.silhouette {
+  width: 75%;
+  height: 75%;
+}
+
+.person-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Text labels ─────────────────────────────────────────────── */
+.person-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: #1a237e;
+  text-align: center;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-label {
+  font-size: 10px;
+  color: #1565c0;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+  padding: 1px 6px;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-label.you-label {
+  color: #2e7d32;
+  background: #e8f5e9;
+  border-color: #81c784;
+}
+
+/* ── Hidden card (your own person) ──────────────────────────── */
+.person-card.my-card .person-image-wrap {
+  background: #f5f5f5;
+  border-color: #bbb;
+}
+
+.hidden-person {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(
+    45deg,
+    #e0e0e0,
+    #e0e0e0 4px,
+    #f5f5f5 4px,
+    #f5f5f5 10px
+  );
+}
+
+.hidden-qmark {
+  font-size: 28px;
+  font-weight: 900;
+  color: #9e9e9e;
+  line-height: 1;
+}
+
+.person-card.my-card .person-name {
+  color: #9e9e9e;
+  font-style: italic;
+}

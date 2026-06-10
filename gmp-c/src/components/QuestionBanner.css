@@ -1,0 +1,121 @@
+/* Banner sits in normal flow — no rounded corners, no box-shadow bloat */
+.qbanner {
+  background: #fffde7;
+  border-bottom: 1px solid #f9a825;  /* already has gmp-banner border-bottom above it */
+  overflow: hidden;
+  animation: banner-in 0.15s ease-out;
+}
+
+@keyframes banner-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* thin amber progress strip */
+.qbanner-timer-track {
+  height: 3px;
+  background: #fff8e1;
+}
+.qbanner-timer-fill {
+  height: 100%;
+  transition: width 1s linear, background 0.5s;
+}
+
+/* body row */
+.qbanner-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  flex-wrap: wrap;
+}
+
+.qbanner-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.qbanner-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #e65100;
+}
+
+.qbanner-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a237e;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qbanner-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Answer buttons — flat, no radius */
+.qbanner-btns {
+  display: flex;
+  gap: 4px;
+}
+
+.qbtn {
+  padding: 4px 14px;
+  border: 1px solid transparent;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.1s;
+
+  &.yes {
+    background: #c8e6c9;
+    border-color: #81c784;
+    color: #1b5e20;
+    &:hover { background: #a5d6a7; }
+  }
+  &.no {
+    background: #ffcdd2;
+    border-color: #ef9a9a;
+    color: #b71c1c;
+    &:hover { background: #ef9a9a; }
+  }
+}
+
+.qbanner-answered {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border: 1px solid transparent;
+  &.yes { background: #c8e6c9; border-color: #81c784; color: #1b5e20; }
+  &.no  { background: #ffcdd2; border-color: #ef9a9a; color: #b71c1c; }
+}
+
+.qbanner-tally {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  .tally-yes     { color: #2e7d32; }
+  .tally-no      { color: #c62828; }
+  .tally-pending { color: #999; }
+}
+
+.qbanner-countdown {
+  font-size: 12px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  min-width: 26px;
+  text-align: right;
+  transition: color 0.5s;
+}
